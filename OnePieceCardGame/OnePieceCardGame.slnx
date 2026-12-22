@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="OnePieceCardGame.Tests/OnePieceCardGame.Tests.csproj" />
+  <Project Path="OnePieceCardGame/OnePieceCardGame.csproj" />
+</Solution>
