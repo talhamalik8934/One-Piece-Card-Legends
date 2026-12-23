@@ -7,7 +7,7 @@ namespace OnePieceCardGame.GameLogic;
 
 public class CollectionManager
 {
-    private readonly List<OwnedCard> cards;
+    private readonly List<OwnedCard> _cards;
 
     // Start with an empty collection.
     public CollectionManager() : this(new List<OwnedCard>()) { }
@@ -15,17 +15,17 @@ public class CollectionManager
     // Start with cards that already exist, for example from a save file.
     public CollectionManager(List<OwnedCard> cards)
     {
-        cards = cards;
+        _cards = cards;
     }
 
     public void AddCard(string cardId)
     {
         // Look for a card with the same Id. The result is null if there is none.
-        var owned = cards.FirstOrDefault(card => card.CardId == cardId);
+        var owned = _cards.FirstOrDefault(card => card.CardId == cardId);
 
         if (owned == null)
         {
-            cards.Add(new OwnedCard { CardId = cardId, Quantity = 1 });
+            _cards.Add(new OwnedCard { CardId = cardId, Quantity = 1 });
         }
         else
         {
@@ -36,9 +36,9 @@ public class CollectionManager
     // Returns 0 if the player doesn't own the card.
     public int GetQuantity(string cardId)
     {
-        return cards.FirstOrDefault(card => card.CardId == cardId)?.Quantity ?? 0;
+        return _cards.FirstOrDefault(card => card.CardId == cardId)?.Quantity ?? 0;
     }
 
     // Read-only, so other classes can't add or remove cards directly.
-    public IReadOnlyList<OwnedCard> GetAll() => cards;
+    public IReadOnlyList<OwnedCard> GetAll() => _cards;
 }
