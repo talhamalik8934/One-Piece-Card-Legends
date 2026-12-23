@@ -1,0 +1,29 @@
+[
+  {
+    "Id": "Luffy_Base",
+    "CharacterName": "Monkey D Luffy",
+    "Form": "Base",
+    "ArtworkPath": "Assets/Cards/Luffy_Base.png",
+    "MaxHP": 150,
+    "Rarity": "Rare",
+    "Attacks": [
+      {
+        "Id": "QUICK_PUNCH",
+        "Name": "Quick Punch",
+        "Description": "A fast, light hit.",
+        "Damage": 40,
+        "EnergyCost": 1,
+        "Type": "Physical"
+      }
+    ],
+    "Abilities": [
+      {
+        "Id": "GUARD",
+        "Name": "Guard",
+        "Description": "Braces against the next attack.",
+        "EnergyCost": 2,
+        "Type": "Defensive"
+      }
+    ]
+  }
+]
