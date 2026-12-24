@@ -1,7 +1,6 @@
 using OnePieceCardGame.Models;
 
 // CollectionManager keeps track of the cards the player owns. A duplicate card
-
 // raises the quantity instead of adding the card a second time.
 namespace OnePieceCardGame.GameLogic;
 
